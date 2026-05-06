@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Trainer_Availability__c</fullName>
+    <description>To show trainer availability time. (add in Trainer Layout)</description>
+    <label>Trainer Availability</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1. Weekdays 2. Weekends 3. Flexible</fullName>
+                <default>false</default>
+                <label>1. Weekdays 2. Weekends 3. Flexible</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

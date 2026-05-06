@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Training_Session</fullName>
+    <active>true</active>
+    <errorConditionFormula>Session_End_Date__c &lt; Session_Start_Date__c</errorConditionFormula>
+    <errorDisplayField>Session_End_Date__c</errorDisplayField>
+    <errorMessage>End Date cannot be earlier than Start Date</errorMessage>
+</ValidationRule>
